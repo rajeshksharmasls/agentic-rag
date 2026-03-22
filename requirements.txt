@@ -1,0 +1,8 @@
+langchain
+langgraph
+langchain-openai
+langchain-community
+chromadb
+tavily-python
+python-dotenv
+pydantic
