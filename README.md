@@ -37,11 +37,6 @@ User Query
 → Final Output
 
 ```
-
-📌 Diagram:
-
----
-
 ## 🧩 Key Components
 
 ### 🔴 Semantic Cache
