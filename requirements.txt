@@ -6,3 +6,7 @@ chromadb
 tavily-python
 python-dotenv
 pydantic
+faiss-cpu
+ragas
+datasets
+tqdm
